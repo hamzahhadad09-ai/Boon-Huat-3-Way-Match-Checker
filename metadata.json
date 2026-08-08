@@ -1,0 +1,8 @@
+{
+  "name": "Remix Boon Huat 3-Way Match Checker",
+  "description": "An Accounts Payable tool to verify supplier invoices against POs and GRNs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
